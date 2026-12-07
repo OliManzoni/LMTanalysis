@@ -6,7 +6,7 @@ The app:
 - imports LMT exports (`.txt` or `.csv`, tab separator detected automatically);
 - splits the `genotype` column into sex and treatment (e.g. `M_SHAM`, `F_THC`; separator configurable);
 - builds file-scoped animal and cage identifiers, because RFID chips (and cage numbers derived from them) are reused between cohorts;
-- removes the cage effect with a linear mixed model (cage as random effect) and expresses each metric as a Z-score relative to the control group, by sex and phase;
+- removes the cage effect with a linear mixed model (cage as random effect), then expresses each metric as a Z-score anchored on the control group at the baseline phase, separately for each sex;
 - groups metrics into behavioural domains and plots phenotypic trajectories across phases (treated/mutant vs control);
 - exports figures and tables.
 
