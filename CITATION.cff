@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "LMT Phenotype Analytics: cage-corrected phenotypic trajectories from Live Mouse Tracker data"
+authors:
+  - family-names: "Manzoni"
+    given-names: "Olivier J."
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+repository-code: "https://github.com/OliManzoni/LMTanalysis"
+license: MIT
+keywords:
+  - Live Mouse Tracker
+  - behaviour
+  - mixed models
+  - streamlit
